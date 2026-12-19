@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,303 · **Forks**: 301 · **Open issues**: 81 · **Contributors**: 11
+- **Stars**: 9,304 · **Forks**: 301 · **Open issues**: 81 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -56,12 +56,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 0 | 0 | 7 | 0 | 3 | 0 |
-| last720d | 2024-12-28 | 0 | 0 | 8 | 2 | 4 | 0 |
+| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last720d | 2024-12-29 | 0 | 0 | 8 | 2 | 4 | 0 |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/mapscii). **8** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.3.1` | ✅ latest |
+| Nix unstable | `0.3.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +81,4 @@ Install metadata for mapscii lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:01Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:30:15Z._
